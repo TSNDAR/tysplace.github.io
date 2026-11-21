@@ -21,6 +21,12 @@ body{
 
 }
 
+.frend{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+}
+
 #header{
     grid-column-start: 1;
     grid-column-end: 6;
